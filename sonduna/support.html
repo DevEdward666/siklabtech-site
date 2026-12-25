@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonduna support</title>
+<meta name="description" content="Help with adding music, playback and your files in Sonduna.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#f5f6fb;--text:#14161f;--soft:#565b6e;--line:#d9dce8;--link:#1d4ed8;--fill:#fff3bf;--fillt:#5c4300}
+@media(prefers-color-scheme:dark){:root{--bg:#0d0f18;--text:#eceef6;--soft:#a3a9bd;--line:#2a2e40;--link:#9db4ff;--fill:#4a3a08;--fillt:#ffe9a3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header,main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem;padding-top:1.5rem;padding-bottom:1.5rem}
+.name{display:flex;align-items:center;gap:.7rem;font-weight:600;margin-right:auto}
+.name img{width:40px;height:40px;border-radius:9px}
+nav{display:flex;gap:1.25rem}
+a{color:var(--link);text-underline-offset:.15em;overflow-wrap:anywhere}
+nav a{padding:.6rem 0}
+nav a[aria-current]{color:var(--text);text-decoration:none;font-weight:600}
+h1{font-size:clamp(1.9rem,6vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:1rem 0;text-wrap:balance}
+h2{font-size:1.35rem;line-height:1.3;margin:2.5rem 0 .75rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;line-height:1.4;margin:1.75rem 0 .25rem}
+p,ul{margin:.5rem 0 1rem}h3+p,h3+ul{margin-top:.25rem}
+ul{padding-left:1.25rem}li{margin:.4rem 0}
+code{font:.9em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+mark{background:var(--fill);color:var(--fillt);padding:.05em .35em;border-radius:4px}
+footer{color:var(--soft);font-size:.9rem;padding-top:2.5rem;padding-bottom:3rem}
+</style>
+</head>
+<body>
+<header>
+<div class="name"><img src="icon.png" alt="" width="40" height="40">Sonduna</div>
+<nav aria-label="Pages"><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+<h1>Sonduna support</h1>
+<p>Need help? Email <a href="mailto:support@siklabtech.org">support@siklabtech.org</a>. Please say which device you use and what happened.</p>
+<h2>Adding music</h2>
+<h3>How do I add my music?</h3>
+<p>Open Settings in Sonduna and choose "Add folder", or choose "Find my music" to look in the usual places. On iPhone and iPad, that means your Music library and Sonduna's own folder in the Files app. On Mac, it means your Music and Downloads folders.</p>
+<h3>Which files can it play?</h3>
+<p>MP3, AAC, ALAC, FLAC, WAV and AIFF.</p>
+<h3>Why is a song missing?</h3>
+<ul>
+<li>It may be in a folder you haven't added.</li>
+<li>It may be in iCloud and not on your device yet. Download it in Files or Finder first.</li>
+<li>The file may be damaged. Collection tells you if any files were left out.</li>
+<li>You may have hidden it. In Settings, look for "Hidden songs".</li>
+</ul>
+<h3>Sonduna can't see my Music library.</h3>
+<p>On iPhone or iPad, open the Settings app, then Apps, Sonduna, and turn on Media &amp; Apple Music.</p>
+<h3>A folder says it isn't connected.</h3>
+<p>Plug the drive back in. Its songs will play again and keep their history.</p>
+<h2>Playing music</h2>
+<h3>Why don't the equalizer, speed, loop or lyrics work on some songs?</h3>
+<p>Songs from an Apple Music subscription are protected by Apple. On iPhone and iPad, Apple's own player plays them, so Sonduna can't change how they sound. They don't play in Sonduna on Mac.</p>
+<h3>How do I add lyrics?</h3>
+<p>Put an <code>.lrc</code> file next to the song, with the same name. For example, <code>Low Tide.mp3</code> and <code>Low Tide.lrc</code>. Sonduna also shows lyrics saved inside the song file.</p>
+<h3>How do I loop part of a song?</h3>
+<p>Open the player, choose Sound, then "Start here" and "End here". Drag the edges on the waveform to adjust.</p>
+<h3>Why is there no crossfade between some songs?</h3>
+<p>Songs that follow each other on an album always play without one, so albums sound the way they were made.</p>
+<h2>Your files and data</h2>
+<h3>Does Sonduna change or delete my music?</h3>
+<p>No. It only reads your files. Removing a folder or hiding a song in Sonduna leaves the files where they are.</p>
+<h3>What happens if I delete the app?</h3>
+<p>On iPhone and iPad, everything Sonduna saved is deleted, including any music you copied into Sonduna's own folder in Files. Move those files first if you want to keep them.</p>
+<h3>Does it collect my data?</h3>
+<p>No. See the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+<footer>Sonduna is a music player for iPhone, iPad and Mac.</footer>
+</body>
+</html>
